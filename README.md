@@ -6,6 +6,9 @@ Integrate an odd number of at least three equally spaced samples with composite 
 
 Scientific and numerical methods · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-simpson-uniform](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-simpson-uniform.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-simpson-uniform)
+
 ## Function
 
 ```blyx
